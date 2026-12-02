@@ -133,4 +133,19 @@ public partial class Form1 : Form
     {
 
     }
+
+    private void btnAbout_Click(object sender, EventArgs e)
+    {
+        MessageBox.Show(
+     "Толь бичиг\n\n" +
+     "Хувилбар: 1.0.0.0\n\n" +
+     "Англи – Орос – Монгол хэлний толь бичиг.\n\n" +
+     "Оюутны код:  M.SW24D004\n" +
+     "Оюутны нэр: B.Urangoo\n\n" +
+     "Copyright © 2026",
+     "Програмын тухай",
+     MessageBoxButtons.OK,
+     MessageBoxIcon.Information
+ );
+    }
 }

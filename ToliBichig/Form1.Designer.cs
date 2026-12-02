@@ -20,6 +20,7 @@
         txtWord = new TextBox();
         btnTranslate = new Button();
         txtResult = new TextBox();
+        btnAbout = new Button();
         SuspendLayout();
         // 
         // lblTitle
@@ -104,11 +105,22 @@
         txtResult.TabIndex = 5;
         txtResult.TabStop = false;
         // 
+        // btnAbout
+        // 
+        btnAbout.Location = new Point(167, 407);
+        btnAbout.Name = "btnAbout";
+        btnAbout.Size = new Size(94, 29);
+        btnAbout.TabIndex = 6;
+        btnAbout.Text = "Тухай";
+        btnAbout.UseVisualStyleBackColor = true;
+        btnAbout.Click += btnAbout_Click;
+        // 
         // Form1
         // 
         AutoScaleMode = AutoScaleMode.None;
         BackColor = Color.FromArgb(38, 57, 58);
-        ClientSize = new Size(460, 396);
+        ClientSize = new Size(458, 469);
+        Controls.Add(btnAbout);
         Controls.Add(lblTitle);
         Controls.Add(cmbFrom);
         Controls.Add(btnSwap);
@@ -132,4 +144,5 @@
     private System.Windows.Forms.TextBox txtWord;
     private System.Windows.Forms.Button btnTranslate;
     private System.Windows.Forms.TextBox txtResult;
+    private Button btnAbout;
 }
